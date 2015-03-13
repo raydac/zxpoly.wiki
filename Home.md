@@ -1,1 +1,1 @@
-Welcome to the zxpoly wiki!
+ZX-Poly was born in 1994 and it is the first multiCPU clone of well-known ZX-Spectrum platform. 
