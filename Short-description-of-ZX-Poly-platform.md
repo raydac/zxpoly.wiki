@@ -32,8 +32,8 @@ Each CPU module has its own ZX128 port For Write
        - Blue from CPU2 memory
        - Bright from CPU3 memory 
    - 5 - ZX-Poly Hi-Res mode, 512x384, pixels colorized by their attributes are placed in chess order on screen
-   - 6 - ZX-Poly video mode, 256x192, 16 colors per pixel, works as mode 4 but masks area by INK color defined in attribute of module CPU0 if INK and PAPER colors in the attribute are the same   
-   - 7 - ZX-Poly video mode, 256x192, 16 colors per pixel as in mode 6, but if detected set FLASH bit in attribute of module CPU0 then attribute color of module 0 in use for block pixels     
+   - 6 - ZX-Poly mix video mode, 256x192, 16 colors per pixel, works as mode 4 but masks area by INK color defined in attribute of module CPU0 if INK and PAPER colors in the attribute are the same   
+   - 7 - ZX-Poly mix video mode, 256x192, 16 colors. ZX-Poly 16 colors will be processed only for blocks which attribute has set FLASH bit, but if INK and PAPER are the same then INK will be in use to fill the block. Blocks which FLASH is off will be processed as in standard ZX-Spectrum mode.     
  - bit 5,6 the bits work only for CPU0, they define index of CPU which memory will be mapped for CPU0 as IO area, any CPU0 writing operation to the mapped memory will be generating /NMI for mapped CPU and any reading operation will be generating /INT for mapped CPU (but #7FFD and #3D00 are not excluded in the mode and can't be used as mapped ports), after reset the value of the bits 00, the mechanism is turned off.
  - bit 7 lock the port and turn off ZX-Poly interruption features 
 
