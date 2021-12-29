@@ -14,7 +14,7 @@ Each CPU module has its own ZX128 port For Write
  - bit 3 the current RAM page as video memory (0 - RAM 5, 1 - RAM 7)
  - bit 4 the current ROM (0 - Basic 128, 1 - Basic 48)
  - bit 5 lock the port to prevent it from changes
- - __bit 6 flag to replace ROM by the RAM 0 page, save into the area allowed only if #3D00 is not locked__
+ - __bit 6 flag to replace ROM by the RAM 0 page, writing operations into the memory area allowed only if #3D00 is not locked__
  - __bit 7 flag to disabe INT for CPU0, it works only if #3D00 and #7FFD are not locked__ 
 
 ## The Main ZX-Poly port (#3D00)
